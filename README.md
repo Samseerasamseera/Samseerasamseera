@@ -40,8 +40,10 @@ I build data and machine-learning systems across analytics, predictive modeling,
 
 ## GitHub Stats
 
-![Samseera's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samseerasamseera&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samseerasamseera&layout=compact&theme=radical)
+![Profile Details](https://raw.githubusercontent.com/Samseerasamseera/Samseerasamseera/main/profile-summary-card-output/default/0-profile-details.svg)
+![Stats](https://raw.githubusercontent.com/Samseerasamseera/Samseerasamseera/main/profile-summary-card-output/default/3-stats.svg)
+![Repos per Language](https://raw.githubusercontent.com/Samseerasamseera/Samseerasamseera/main/profile-summary-card-output/default/1-repos-per-language.svg)
+![Most Commit Language](https://raw.githubusercontent.com/Samseerasamseera/Samseerasamseera/main/profile-summary-card-output/default/2-most-commit-language.svg)
 
 ## Connect
 
