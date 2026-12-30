@@ -9,11 +9,11 @@ I build data and machine-learning systems across analytics, predictive modeling,
 ## Skills
 
 - **Languages:** Python, SQL, R
-- **Data Science:** Pandas, NumPy, Scikit-learn, statistics, feature engineering, model evaluation, explainable AI
-- **AI/ML:** Machine learning, NLP, generative AI, LLM applications, RAG, LangChain
-- **Data & Visualization:** Tableau, Matplotlib, data analysis, data storytelling
-- **Engineering:** FastAPI, Django, REST APIs, PostgreSQL, ChromaDB, Docker
-- **Cloud & Tools:** AWS, Git, GitHub
+- **Data Science & ML:** Pandas, NumPy, Scikit-learn, XGBoost, statistics, feature engineering, model evaluation, explainable AI
+- **AI & NLP:** Machine learning, NLP, generative AI, LLM applications, RAG, LangChain, Hugging Face
+- **Data & Visualization:** Tableau, Matplotlib, Power BI, data analysis, data storytelling
+- **Engineering & MLOps:** FastAPI, Django, REST APIs, PostgreSQL, ChromaDB, Docker, MLflow, CI/CD
+- **Cloud & Tools:** AWS, GCP, Git, GitHub
 
 ## Professional Experience
 
@@ -24,7 +24,7 @@ I build data and machine-learning systems across analytics, predictive modeling,
 - Developing reliable analytics and machine-learning workflows that turn complex data into actionable insights.
 
 ### Data Scientist — Centre for Integrative Omics Data Science (CIODS)
-**August 2023 – April 27, 2026**
+**August 2023 – April 2026**
 
 - Developed and managed scientific data workflows and the Phospho Proteome Database.
 - Performed data analysis and visualization using Python, Pandas, Matplotlib, and Tableau.
@@ -45,5 +45,6 @@ I build data and machine-learning systems across analytics, predictive modeling,
 
 ## Connect
 
+- 📧 [samseerasam99@gmail.com](mailto:samseerasam99@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/samseera-sam-82aa45433/)
 - [GitHub](https://github.com/Samseerasamseera)
