@@ -61,24 +61,6 @@ Data Scientist focused on turning data into reliable, practical AI solutions. I 
 - Applied machine-learning and statistical methods to drug-resistance research and predictive modeling.
 - Created dynamic visualizations with Tableau and Python to facilitate data-driven decision-making.
 
-## 🏆 Certifications
-
-<!-- Add your certifications here, e.g.:
-- **SQL (Advanced)** - HackerRank([link](https://www.hackerrank.com/...))
-- **Introduction to Data Science in Python** - University of Michigan (2023)([link](https://www.coursera.org/...))
-- **Tableau Training** - Simplilearn
--->
-
-*Coming soon.*
-
-## 📚 Publications
-
-<!-- Add your publications here with links, e.g.:
-- Title of your publication([link](https://...))
--->
-
-*Coming soon.*
-
 ## 📬 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samseera-sam-82aa45433/)
