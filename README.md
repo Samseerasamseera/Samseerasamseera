@@ -15,6 +15,21 @@ I build data and machine-learning systems across analytics, predictive modeling,
 - **Engineering:** FastAPI, Django, REST APIs, PostgreSQL, ChromaDB, Docker
 - **Cloud & Tools:** AWS, Git, GitHub
 
+## Professional Experience
+
+### Data Scientist — Chimera Technologies
+**November 2026 – Present**
+
+- Building practical data-science and AI solutions using Python, SQL, machine learning, generative AI, and data visualization.
+- Developing reliable analytics and machine-learning workflows that turn complex data into actionable insights.
+
+### Data Scientist — Centre for Integrative Omics Data Science (CIODS)
+**August 2023 – April 27, 2026**
+
+- Developed and managed scientific data workflows and the Phospho Proteome Database.
+- Performed data analysis and visualization using Python, Pandas, Matplotlib, and Tableau.
+- Applied machine-learning and statistical methods to drug-resistance research and predictive modeling.
+
 ## Featured Focus Areas
 
 - Customer churn prediction and optimization
